@@ -1,0 +1,87 @@
+/*.enquiry-section {
+  background-color: #f0f8ff;
+  padding: 50px 20px;
+}
+
+.enquiry-container {
+  max-width: 800px;
+  margin: auto;
+  background: #fff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+}
+
+.form-title {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #004080;
+  text-align: center;
+}
+
+.enquiry-form .form-group {
+  margin-bottom: 20px;
+}
+
+.enquiry-form label {
+  display: block;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.enquiry-form input,
+.enquiry-form textarea,
+.enquiry-form select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: #f9f9f9;
+}
+
+.checkbox-group {
+  display: flex;
+  align-items: center; 
+  /*gap: 10px; 
+  margin-bottom: 1rem;
+}
+
+.checkbox-group input[type="checkbox"] {
+  margin: 0;
+  padding: 0;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  accent-color: #004080; 
+}
+  /* Optional for blue checkbox */
+
+
+/*.checkbox-group label {
+  margin: 0;
+  padding: 0;
+  font-size: 1rem;
+  color: #333;
+  cursor: pointer;
+  line-height: 1; 
+} 
+
+
+
+/*.submit-btn {
+  background-color: #004080;
+  color: white;
+  padding: 12px 25px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #0066cc;
+} 
+*/

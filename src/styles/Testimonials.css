@@ -1,0 +1,66 @@
+.testimonials {
+  background-color: #ffffff;
+  padding: 3rem 2rem;
+  border-top: 3px solid #007BFF;
+  text-align: center;
+}
+
+.testimonials h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #007BFF;
+  margin-bottom: 2rem;
+}
+
+/* Grid layout */
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .testimonials-grid {
+    grid-template-columns: 1fr 1fr; /* 2 columns on tablets+ */
+  }
+}
+
+/* Individual cards */
+.testimonial-card {
+  background: #f9f9f9;
+  border: 1px solid #e2e2e2;
+  border-radius: 10px;
+  padding: 1.8rem 1.5rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  text-align: left; /* align content inside card */
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* Feedback text */
+.testimonial-feedback {
+  font-size: 1.05rem;
+  font-style: italic;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Client name */
+.testimonial-name {
+  margin-top: 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #0056b3;
+}
+
+/* Client company */
+.testimonial-company {
+  margin-top: 0.2rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #555;
+}

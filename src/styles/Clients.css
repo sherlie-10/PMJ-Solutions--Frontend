@@ -1,0 +1,77 @@
+/* Stop Android/iOS from secretly resizing text */
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+/* Section shell */
+.clients {
+  padding: 3rem 1rem;          /* fixed the typo (was 4rem rem) */
+  background: #fff;
+  text-align: center;
+  font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* H2: big but controlled on mobile */
+.clients-container h2 {
+  font-weight: 700;
+  color: #034587;
+  margin-bottom: 1.75rem;
+  /* scales between small phones and desktop */
+  font-size: clamp(1.6rem, 5vw, 2.4rem);
+  line-height: 1.15;
+  letter-spacing: 0.3px;
+}
+
+/* Section title */
+.client-section {
+  margin-bottom: 2.5rem;
+}
+
+.client-section h3 {
+  color: #0c66c1;
+  font-weight: 600;
+  margin-bottom: 1.25rem;
+  font-size: clamp(1.05rem, 3.8vw, 1.4rem);
+  line-height: 1.25;
+}
+
+/* Cards grid */
+.client-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.25rem;
+}
+
+/* Cards */
+.client-card {
+  background: #f9f9f9;
+  border-radius: 14px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.10);
+  padding: 0.9rem 1.25rem;
+  min-width: 220px;
+  max-width: 680px;
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.client-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* Card text */
+.client-card p {
+  margin: 0;
+  font-weight: 500;
+  color: #0b08a6;
+  /* tame sizes on small Android screens too */
+  font-size: clamp(0.95rem, 3.2vw, 1rem);
+  line-height: 1.45;
+}
+
+/* Slightly tighter spacing on very small phones */
+@media (max-width: 375px) {
+  .clients { padding: 2.25rem 0.9rem; }
+  .client-grid { gap: 1rem; }
+}

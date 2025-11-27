@@ -1,0 +1,134 @@
+
+/* ============================
+   GLOBAL MOBILE SPACING FIXES
+   (Tighter, cleaner layout)
+   ============================ */
+
+@media (max-width: 576px) {
+
+  /* HEADER + NAVBAR */
+  .navbar,
+  header,
+  .site-header {
+    padding-top: 6px !important;
+    padding-bottom: 6px !important;
+  }
+
+  .navbar-brand img,
+  .logo img {
+    height: 26px !important;
+    width: auto !important;
+  }
+
+  .navbar .container,
+  header .container {
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+  }
+
+
+  /* HERO / BANNER */
+  .hero,
+  .hero-banner,
+  .page-hero,
+  .banner {
+    padding-top: 10px !important;
+    padding-bottom: 10px !important;
+    margin-top: 0 !important;
+  }
+
+
+  /* UNIVERSAL SECTION SPACING (much tighter) */
+  section,
+  .section,
+  .services-section,
+  .portfolio-section {
+    padding-top: 12px !important;
+    padding-bottom: 12px !important;
+    margin-top: 0 !important;
+    margin-bottom: 12px !important;
+  }
+
+
+  /* CARDS / PILLS */
+  .card,
+  .feature-card,
+  .pill,
+  .service-card,
+  .portfolio-card {
+    margin: 6px 0 !important;
+    padding: 10px 12px !important;
+    border-radius: 12px !important;
+    box-shadow: 0 5px 14px rgba(0,0,0,0.05) !important;
+  }
+
+
+  /* LIST ITEMS */
+  .list-group-item,
+  .feature-item {
+    padding: 8px 10px !important;
+  }
+
+
+  /* CONTAINERS */
+  .container,
+  .container-fluid {
+    padding-left: 12px !important;
+    padding-right: 12px !important;
+  }
+
+
+  /* HEADINGS */
+  h1, h2, h3, h4 {
+    margin-top: 6px !important;
+    margin-bottom: 8px !important;
+  }
+
+
+  /* FIX BOOTSTRAP’S HUGE SPACING */
+  .mt-5, .mb-5 {
+    margin-top: 0.75rem !important;
+    margin-bottom: 0.75rem !important;
+  }
+
+  .pt-5, .pb-5, .py-5 {
+    padding-top: 0.75rem !important;
+    padding-bottom: 0.75rem !important;
+  }
+
+
+  /* BODY PADDING UNDER NAV */
+  body {
+    padding-top: 50px !important;
+  }
+}
+
+
+/* Phone: disable parallax/fixed bg so it scrolls */
+@media (max-width: 576px) {
+  .hero,
+  .hero-banner,
+  .banner,
+  .page-hero {
+    background-attachment: scroll !important;   /* key fix */
+    background-size: cover !important;
+    background-position: center top !important;
+    position: relative !important;              /* ensure not fixed */
+  }
+  body,
+  html {
+    overflow-x: hidden;                          /* safety */
+  }
+}
+
+/* Tablet & up: keep normal (no parallax) unless you really need it */
+@media (min-width: 577px) {
+  .hero,
+  .hero-banner,
+  .banner,
+  .page-hero {
+    background-attachment: scroll;              /* use scroll everywhere for reliability */
+    background-size: cover;
+    background-position: center top;
+  }
+}

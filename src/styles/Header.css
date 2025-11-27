@@ -1,0 +1,204 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+html { scroll-behavior: smooth; }
+
+/* ===== Header shell ===== */
+.site-header {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ffffff 0%, #758db3 100%);
+  box-shadow: 0 4px 12px rgba(0, 51, 102, 0.1);
+  padding: 1px 2px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Remove extra Navbar padding from Bootstrap */
+.custom-navbar {
+  padding: 0;
+  backdrop-filter: saturate(120%) blur(2px);
+}
+
+/* ===== Brand area ===== */
+.brand-container,
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+/* ===== Logo image ===== */
+.brand-logo,
+.navbar-brand img {
+  height: clamp(64px, 10vw, 125px);
+  width: auto;
+  display: block;
+  object-fit: contain;
+  image-rendering: -webkit-optimize-contrast;
+  transition: transform .2s ease;
+  flex-shrink: 0;
+  max-height: none !important;
+}
+.brand-logo:hover { transform: scale(1.03); }
+
+/* Optional fallback text */
+.brand-name {
+  font-weight: 600;
+  font-size: 2rem;
+  color: #003366;
+  margin-bottom: 2px;
+  letter-spacing: 0.5px;
+  transition: transform 0.3s ease;
+}
+.brand-name:hover { transform: scale(1.05); }
+.brand-tagline {
+  font-size: 0.85rem;
+  color: #5c6f84;
+  font-weight: 400;
+  margin-top: -2px;
+  letter-spacing: 0.5px;
+}
+
+/* ===== Nav links ===== */
+.custom-navbar .nav-link {
+  position: relative;
+  margin-left: 32px;
+  margin-right: 6px;
+  color: #003366 !important;
+  font-weight: 500;
+  font-size: 0.95rem;
+  line-height: 1.2;
+  transition: color 0.25s ease;
+}
+.custom-navbar .nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #0056b3;
+  transition: width 0.25s ease;
+}
+.custom-navbar .nav-link:hover::after { width: 100%; }
+.custom-navbar .nav-link:hover { color: #067af6 !important; }
+.custom-navbar .nav-link.active { color: #0056b3 !important; }
+.custom-navbar .nav-link.active::after { width: 100%; }
+
+/* ===== Navbar toggler (mobile hamburger) ===== */
+.navbar-toggler { border: none; box-shadow: none !important; }
+.navbar-toggler:focus { outline: none; }
+
+/* Ensure the bar always has room for a taller logo */
+.navbar { min-height: 84px; }
+
+/* ===== Responsive ===== */
+@media (max-width: 992px) {
+  .custom-navbar .nav-link { margin-left: 20px; }
+}
+
+/* ===== Bulletproof mobile overrides ===== */
+@media (max-width: 768px) {
+  .brand-container { gap: 8px; }
+
+  .navbar-brand .brand-logo,
+  .brand-logo,
+  .navbar-brand img {
+    height: 100px !important;
+    width: auto !important;
+    max-height: none !important;
+    flex-shrink: 0 !important;
+  }
+
+  .navbar-brand {
+    display: flex !important;
+    align-items: center !important;
+    padding-top: 6px !important;
+    padding-bottom: 6px !important;
+  }
+
+  .brand-name { font-size: 1.6rem; }
+  .brand-tagline { font-size: 0.8rem; }
+
+  .custom-navbar .nav-link {
+    margin-left: 0;
+    padding: 10px 0;
+    text-align: center;
+  }
+
+  .custom-navbar {
+    background-color: #ffffff;
+    border-top: 1px solid #d7deea;
+    padding-top: 8px !important;
+    padding-bottom: 8px !important;
+  }
+}
+
+/* Extra-small phones: make it even bolder */
+@media (max-width: 480px) {
+  .navbar-brand .brand-logo,
+  .brand-logo,
+  .navbar-brand img {
+    height: 110px !important;
+  }
+}
+
+/* helpful when scrolling to anchors so content not hidden by sticky header */
+#about-us, #portfolio, #testimonials, #contact, #services { scroll-margin-top: 90px; }
+
+/* =========================
+   iOS Safari header lock
+   (no zoom change, just steadier/taller header on iPhones)
+   ========================= */
+html { -webkit-text-size-adjust: 100%; }
+body { overflow-x: hidden; -webkit-tap-highlight-color: transparent; }
+
+/* Keep form controls >=16px so iOS doesn't auto-zoom on focus */
+input, select, textarea { font-size: 16px; }
+
+/* Target iOS Safari specifically */
+@supports (-webkit-touch-callout: none) {
+  .site-header {
+    padding-top: calc(16px + env(safe-area-inset-top));
+    padding-bottom: 16px;
+  }
+  .navbar { min-height: 92px; }
+  .navbar-brand { min-height: 70px; }
+  .custom-navbar .nav-link {
+    line-height: 1.25;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  .site-header { -webkit-overflow-scrolling: touch; }
+}
+
+/* ===== Full-bleed header (remove side white space on mobile) ===== */
+@media (max-width: 768px) {
+  /* remove Bootstrap container gutters ONLY inside the HEADER */
+  .site-header .container,
+  .custom-navbar .container,
+  .navbar > .container {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    max-width: 100% !important;
+  }
+
+  /* FINAL FIX: when nav sits directly under site-header */
+  .site-header > nav .container {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  /* add small inset so logo/hamburger aren’t glued to the edges */
+  .navbar-brand { padding-left: 12px !important; }
+  .navbar-toggler { margin-right: 12px !important; }
+
+  /* collapsed dropdown menu padding */
+  .navbar-collapse {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+}

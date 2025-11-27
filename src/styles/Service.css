@@ -1,0 +1,220 @@
+/* ============================
+   SECTION WRAPPER (SPACING FIXED)
+   ============================ */
+#services {
+  background: linear-gradient(to bottom right, #E6F0FF, #ffffff);
+  padding-top: 2rem;      /* FIXED (was 25rem) */
+  padding-bottom: 2rem;   /* FIXED (was 20rem) */
+  margin-top: 0;
+  margin-bottom: 2rem;    /* space before portfolio/photos */
+}
+
+/* ============================
+   CONTAINER
+   ============================ */
+.services-container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 1rem;
+  text-align: center;
+}
+
+/* ============================
+   HEADING
+   ============================ */
+#services h2 {
+  font-family: 'Segoe UI', sans-serif;
+  font-weight: 800;
+  text-transform: uppercase;
+  position: relative;
+  display: inline-block;
+  font-size: 2.2rem;
+  color: #0056b3;
+  margin-bottom: 1rem;     /* tightened */
+}
+
+#services h2::after {
+  content: "";
+  display: block;
+  height: 4px;
+  width: 60px;
+  background-color: #007BFF;
+  border-radius: 4px;
+  margin: 0.5rem auto 0;
+  transition: width 0.3s ease-in-out;
+}
+
+#services h2:hover::after {
+  width: 100px;
+}
+
+/* ============================
+   GRID SPACING (TIGHTENED)
+   ============================ */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.2rem;         /* was 1.5rem — cleaner */
+  margin-top: 1.5rem;  /* was 2.5rem — fixed */
+}
+
+/* ============================
+   SERVICE CARDS
+   ============================ */
+.service-card {
+  background-color: #ffffff;
+  padding: 2rem 1.5rem;
+  border-radius: 1rem;
+  border: 2px solid transparent;
+  transition: all 0.4s ease;
+  box-shadow: 0 4px 20px rgba(0, 123, 255, 0.08);
+  cursor: pointer;
+  text-align: center;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 123, 255, 0.18);
+  border-image: linear-gradient(45deg, #007BFF, #66ccff) 1;
+  border-radius: 16px;
+}
+
+/* ICONS + TEXT */
+.icon {
+  font-size: 2.5rem;
+  color: #007BFF;
+  margin-bottom: 1rem;
+}
+
+.service-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 0.45rem;
+}
+
+.service-description {
+  font-size: 0.99rem;
+  color: #444;
+  line-height: 1.5;
+}
+
+/* ============================
+   SUBSECTIONS (TIGHTER)
+   ============================ */
+.svc-subsection {
+  margin-top: 2.5rem; /* was 3.5rem — reduced */
+  text-align: left;
+}
+
+.svc-subtitle {
+  font-family: 'Segoe UI', sans-serif;
+  font-weight: 800;
+  font-size: 1.35rem;
+  color: #0b4a88;
+  letter-spacing: 0.2px;
+  margin-bottom: 1rem; /* was 1.2rem */
+  display: inline-block;
+  position: relative;
+}
+
+.svc-subtitle::after {
+  content: "";
+  height: 3px;
+  width: 52px;
+  background: #007BFF;
+  border-radius: 3px;
+  display: block;
+  margin-top: 6px;
+}
+
+/* ============================
+   ADDITIONAL SERVICES CARDS
+   ============================ */
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.info-card {
+  background: #ffffff;
+  border: 1px solid #e6eefb;
+  border-radius: 14px;
+  padding: 1rem 1.1rem;
+  box-shadow: 0 6px 20px rgba(0, 123, 255, 0.08);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.info-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(0, 123, 255, 0.18);
+}
+
+.info-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.mini-icon {
+  font-size: 1.15rem;
+  color: #007BFF;
+}
+
+.info-title {
+  font-weight: 700;
+  color: #0b4a88;
+}
+
+.info-desc {
+  color: #44556b;
+  font-size: 0.95rem;
+}
+
+/* ============================
+   BULLET LIST
+   ============================ */
+.bullet-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  border: 1px solid #e6eefb;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0, 123, 255, 0.08);
+}
+
+.bullet-item {
+  position: relative;
+  padding: 0.8rem 1.1rem 0.8rem 2.1rem; /* tightened */
+  border-bottom: 1px solid #eef4ff;
+  color: #233041;
+  font-size: 0.98rem;
+}
+
+.bullet-item:last-child { border-bottom: 0; }
+
+.bullet-item::before {
+  content: "";
+  position: absolute;
+  left: 0.9rem;
+  top: 1rem;
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: #007BFF;
+  box-shadow: 0 0 0 3px rgba(0,123,255,0.15);
+}
+
+/* ============================
+   DESKTOP SPACING
+   ============================ */
+@media (min-width: 1024px) {
+  #services {
+    padding-top: 1rem;      /* was 4.5rem — cleaner */
+    padding-bottom: 0;
+    margin-bottom: 2rem;
+  }
+}
