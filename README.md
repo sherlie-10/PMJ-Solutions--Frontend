@@ -1,70 +1,109 @@
-# Getting Started with Create React App
+# PMJ Logistics Solutions - Frontend 🚛
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A professional, fully responsive business website built for **PMJ Logistics Solutions** — a logistics and supply chain company. The website is live and accessible on Google.
 
-## Available Scripts
+🌐 **Live Website:** [pmjlogisticssolutions.com](https://pmjlogisticssolutions.com)
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 📌 About the Project
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+This is a freelance project developed for a real client. The goal was to build a professional web presence for PMJ Logistics Solutions that showcases their services, portfolio.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## ✨ Features
 
-### `npm test`
+- 🏠 **Home Page** — Professional landing page with company introduction
+- 🛠️ **Services Section** — Detailed overview of logistics services offered
+- 🖼️ **Portfolio Section** — Showcase of past work and projects
+- ⭐ **Testimonials** — Client reviews and feedback
+- 📱 **Fully Responsive** — Works seamlessly on mobile, tablet, and desktop
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## 🛠️ Tech Stack
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### Frontend
+- ⚛️ **React.js** — Component based UI development
+- 🎨 **CSS** — Custom styling and animations
+- ⚡ **JavaScript** — Dynamic interactions and functionality
+- 🌐 **HTML** — Semantic markup structure
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
 
 ### Deployment
+- 🌍 **GoDaddy** — Domain and hosting for frontend
+- 🔗 **Live on Google** — Indexed and accessible worldwide
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+---
 
-### `npm run build` fails to minify
+## 🚀 Getting Started
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+### Prerequisites
+Make sure you have the following installed:
+- Node.js (v14 or above)
+- npm
+
+### Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/sherlie-10/PMJ-Solutions--Frontend.git
+
+# Navigate to project directory
+cd PMJ-Solutions--Frontend
+
+# Install dependencies
+npm install
+
+# Start development server
+npm start
+```
+
+Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+
+### Production Build
+
+```bash
+# Create optimized production build
+npm run build
+```
+
+The build files will be generated in the `build` folder, ready for deployment.
+
+---
+
+## 📁 Project Structure
+
+```
+PMJ-Solutions--Frontend/
+├── public/          # Static assets and index.html
+├── src/             # React components and source code
+│   ├── components/  # Reusable UI components
+│   ├── pages/       # Page level components
+│   └── App.js       # Main application component
+├── package.json     # Project dependencies
+└── README.md        # Project documentation
+```
+
+---
+
+## 🔗 Backend Repository
+
+The enquiry form backend is built with Java Spring Boot.
+👉 [PMJ Backend Repository](https://github.com/sherlie-10/pmj-backend)
+
+---
+
+## 👩‍💻 Developer
+
+**Sherlie Waghmare**
+- 💼 [LinkedIn](https://www.linkedin.com/in/sherlie-waghmare-6313b826a/)
+- 🐙 [GitHub](https://github.com/sherlie-10)
+- 📧 sherliewaghmare@gmail.com
+
+---
+
+## 📄 License
+
+This project was developed as a freelance project for PMJ Logistics Solutions.
+All rights reserved © 2025 PMJ Logistics Solutions.
