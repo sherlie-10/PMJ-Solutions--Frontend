@@ -2,7 +2,7 @@
 
 A professional, fully responsive business website built for **PMJ Logistics Solutions** — a logistics and supply chain company. The website is live and accessible on Google.
 
-🌐 **Live Website:** [pmjlogisticssolutions.com](https://pmjlogisticssolutions.com)
+🌐 **Live Website:** [pmjlogisticssolutions.com](https://pmjlogisticssolutions.in)
 
 ---
 
